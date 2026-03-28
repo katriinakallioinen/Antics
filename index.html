@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Scholarly Editorial - The Archivist</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-container": "#fffbff",
+              "primary-fixed-dim": "#ffb4ac",
+              "error-container": "#ffdad6",
+              "tertiary-container": "#008097",
+              "surface-container-lowest": "#ffffff",
+              "secondary-container": "#ff857a",
+              "on-error-container": "#93000a",
+              "surface-container-low": "#f3f3f3",
+              "outline": "#906f6c",
+              "on-tertiary-container": "#f9fdff",
+              "error": "#ba1a1a",
+              "secondary-fixed-dim": "#ffb4ac",
+              "on-error": "#ffffff",
+              "outline-variant": "#e4beb9",
+              "secondary-fixed": "#ffdad6",
+              "primary-fixed": "#ffdad6",
+              "surface-container-highest": "#e2e2e2",
+              "on-secondary-container": "#751d19",
+              "surface-dim": "#dadada",
+              "primary": "#b7131a",
+              "surface-container-high": "#e8e8e8",
+              "tertiary-fixed-dim": "#72d4ef",
+              "on-surface": "#1a1c1c",
+              "primary-container": "#db322f",
+              "surface-bright": "#f9f9f9",
+              "inverse-on-surface": "#f1f1f1",
+              "on-primary-fixed-variant": "#93000d",
+              "on-secondary": "#ffffff",
+              "on-surface-variant": "#5b403d",
+              "on-primary": "#ffffff",
+              "tertiary": "#006578",
+              "tertiary-fixed": "#afecff",
+              "inverse-primary": "#ffb4ac",
+              "background": "#f9f9f9",
+              "inverse-surface": "#2f3131",
+              "surface-tint": "#bb171c",
+              "secondary": "#a13d36",
+              "on-background": "#1a1c1c",
+              "on-secondary-fixed-variant": "#822622",
+              "surface-variant": "#e2e2e2",
+              "on-tertiary-fixed": "#001f27",
+              "on-secondary-fixed": "#410002",
+              "on-tertiary": "#ffffff",
+              "on-tertiary-fixed-variant": "#004e5d",
+              "on-primary-fixed": "#410002",
+              "surface-container": "#eeeeee",
+              "surface": "#f9f9f9"
+            },
+            fontFamily: {
+              "serif": ["Newsreader", "serif"],
+              "headline": ["Newsreader", "serif"],
+              "body": ["Newsreader", "serif"],
+              "label": ["Newsreader", "serif"]
+            },
+            borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Newsreader', serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+        .focus-line { position: relative; }
+        .focus-line::before, .focus-line::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 2px;
+            height: 20px;
+            background-color: #e4beb9; /* outline-variant */
+        }
+        .focus-line::before { top: -30px; }
+        .focus-line::after { bottom: -30px; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed overflow-hidden">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 left-0 w-full z-50 bg-[#F9F9F9] dark:bg-[#1A1C1C]">
+<nav class="flex justify-between items-center w-full px-12 py-6 max-w-none">
+<div class="text-xl font-medium tracking-tighter text-[#1A1C1C] dark:text-[#F9F9F9] font-serif uppercase">
+                Scholarly Editorial
+            </div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-[#1A1C1C] dark:text-[#F9F9F9] opacity-60 font-serif tracking-tight hover:opacity-100 transition-opacity duration-200" href="#">Archive</a>
+<a class="text-[#1A1C1C] dark:text-[#F9F9F9] opacity-60 font-serif tracking-tight hover:opacity-100 transition-opacity duration-200" href="#">Library</a>
+<a class="text-[#1A1C1C] dark:text-[#F9F9F9] opacity-60 font-serif tracking-tight hover:opacity-100 transition-opacity duration-200" href="#">Annotations</a>
+</div>
+<div class="flex items-center space-x-6">
+<button class="text-[#1A1C1C] dark:text-[#F9F9F9] opacity-60 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined" data-icon="contrast">contrast</span>
+</button>
+<button class="text-[#1A1C1C] dark:text-[#F9F9F9] opacity-60 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+</div>
+</nav>
+<div class="bg-[#F3F3F3] dark:bg-[#252525] h-[1px] w-full"></div>
+</header>
+<!-- Side Navigation Bar -->
+<aside class="fixed left-0 top-0 h-full flex flex-col p-8 z-40 bg-[#F3F3F3] dark:bg-[#121212] w-64 hidden lg:flex">
+<div class="mt-20 mb-12">
+<h1 class="text-lg font-bold text-[#1A1C1C] dark:text-[#F9F9F9]">The Archivist</h1>
+<p class="text-[10px] uppercase tracking-widest opacity-40">V.2.0.4</p>
+</div>
+<nav class="flex flex-col space-y-6">
+<a class="text-[#B7131A] dark:text-[#E53935] font-bold font-serif text-sm uppercase tracking-[0.05em] flex items-center group" href="#">
+<span class="material-symbols-outlined mr-4" data-icon="menu_book" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+                Reader
+            </a>
+<a class="text-[#1A1C1C] dark:text-[#F9F9F9] opacity-50 font-serif text-sm uppercase tracking-[0.05em] font-bold flex items-center hover:bg-[#E8E8E8] dark:hover:bg-[#2A2A2A] transition-colors duration-200 p-2 -ml-2" href="#">
+<span class="material-symbols-outlined mr-4" data-icon="upload_file">upload_file</span>
+                Upload
+            </a>
+<a class="text-[#1A1C1C] dark:text-[#F9F9F9] opacity-50 font-serif text-sm uppercase tracking-[0.05em] font-bold flex items-center hover:bg-[#E8E8E8] dark:hover:bg-[#2A2A2A] transition-colors duration-200 p-2 -ml-2" href="#">
+<span class="material-symbols-outlined mr-4" data-icon="collections_bookmark">collections_bookmark</span>
+                Library
+            </a>
+<a class="text-[#1A1C1C] dark:text-[#F9F9F9] opacity-50 font-serif text-sm uppercase tracking-[0.05em] font-bold flex items-center hover:bg-[#E8E8E8] dark:hover:bg-[#2A2A2A] transition-colors duration-200 p-2 -ml-2" href="#">
+<span class="material-symbols-outlined mr-4" data-icon="analytics">analytics</span>
+                Statistics
+            </a>
+</nav>
+<div class="mt-auto pt-8 border-t border-outline-variant/20">
+<div class="mb-4">
+<p class="text-[10px] uppercase tracking-widest opacity-40 mb-2">Active Session</p>
+<p class="text-xs italic font-serif opacity-80">Giddens_Reflexivity.pdf</p>
+</div>
+<div class="h-1 w-full bg-surface-container-high">
+<div class="h-full bg-primary w-[42%]"></div>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="lg:ml-64 pt-24 min-h-screen flex flex-col items-center justify-center px-8 relative">
+<!-- Empty State / Upload Area (Hidden when reading) -->
+<section class="hidden w-full max-w-2xl border border-dashed border-outline-variant/40 p-16 flex flex-col items-center justify-center text-center bg-surface-container-low">
+<span class="material-symbols-outlined text-4xl opacity-20 mb-4" data-icon="cloud_upload">cloud_upload</span>
+<h2 class="text-xl font-serif mb-2">Begin Modern Consumption</h2>
+<p class="text-sm opacity-60 mb-8 max-w-xs">Upload your manuscript or digital archive (PDF, EPUB) to begin the accelerated reading protocol.</p>
+<button class="bg-on-surface text-surface px-8 py-3 font-serif text-sm hover:opacity-90 transition-opacity">Select Archive</button>
+</section>
+<!-- Active Reading Mode (RSVP Interface) -->
+<section class="w-full flex flex-col items-center">
+<div class="w-full max-w-3xl mb-12">
+<div class="flex justify-between items-end mb-4 border-b border-outline-variant/10 pb-2">
+<span class="text-[10px] uppercase tracking-widest opacity-40">Contextual Reference</span>
+<span class="text-[10px] uppercase tracking-widest opacity-40">Chapter IV: The Structural Paradox</span>
+</div>
+<p class="text-sm italic opacity-30 text-center font-serif leading-relaxed line-clamp-2">
+                    ...the conditions of social reproduction are always already mediated by the agent's reflexivity within the recursive patterns of institutionalized discourse...
+                </p>
+</div>
+<div class="focus-line flex items-center justify-center w-full py-20 relative">
+<!-- Masking Gradients -->
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-transparent to-surface pointer-events-none z-10"></div>
+<div class="relative z-0 text-7xl md:text-8xl font-serif tracking-tight select-none">
+<span class="opacity-10">Epis</span><span class="text-primary font-bold">t</span><span class="opacity-10">emology</span>
+</div>
+</div>
+<div class="w-full max-w-3xl mt-12 grid grid-cols-3 items-start border-t border-outline-variant/10 pt-8">
+<div class="text-left">
+<p class="text-[10px] uppercase tracking-widest opacity-40">Time Remaining</p>
+<p class="text-lg font-serif">14:22</p>
+</div>
+<div class="text-center border-x border-outline-variant/10 px-4">
+<p class="text-[10px] uppercase tracking-widest opacity-40">Processing Velocity</p>
+<p class="text-lg font-serif">450 <span class="text-xs opacity-40 uppercase">wpm</span></p>
+</div>
+<div class="text-right">
+<p class="text-[10px] uppercase tracking-widest opacity-40">Archival Progress</p>
+<p class="text-lg font-serif">42%</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar (Refined Control Panel) -->
+<footer class="fixed bottom-0 left-0 w-full z-50 bg-[#F9F9F9]/80 dark:bg-[#1A1C1C]/80 backdrop-blur-xl">
+<div class="border-t-[0.5px] border-[#1A1C1C]/10 dark:border-[#F9F9F9]/10"></div>
+<div class="flex flex-col md:flex-row justify-between items-center py-4 px-12 max-w-6xl mx-auto space-y-4 md:space-y-0">
+<!-- WPM Adjustment -->
+<div class="flex items-center space-x-6 w-full md:w-1/3">
+<span class="material-symbols-outlined text-sm opacity-40" data-icon="speed">speed</span>
+<div class="flex-1 group relative flex items-center">
+<input class="w-full h-[1px] bg-outline-variant/30 appearance-none cursor-pointer accent-primary" max="900" min="60" type="range" value="450"/>
+</div>
+<span class="text-[10px] font-serif uppercase tracking-widest opacity-60 w-12">450 WPM</span>
+</div>
+<!-- Main Controls -->
+<div class="flex items-center space-x-12">
+<button class="flex flex-col items-center justify-center text-[#1A1C1C] dark:text-[#F9F9F9] opacity-40 hover:opacity-100 transition-opacity active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="replay_10">replay_10</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#B7131A] dark:text-[#E53935] active:scale-90 duration-200">
+<span class="material-symbols-outlined text-5xl" data-icon="pause_circle" style="font-variation-settings: 'FILL' 1;">pause_circle</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#1A1C1C] dark:text-[#F9F9F9] opacity-40 hover:opacity-100 transition-opacity active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="forward_10">forward_10</span>
+</button>
+</div>
+<!-- Theme & Meta -->
+<div class="flex items-center justify-end space-x-8 w-full md:w-1/3">
+<button class="flex items-center space-x-2 text-[#1A1C1C] dark:text-[#F9F9F9] opacity-40 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-sm" data-icon="dark_mode">dark_mode</span>
+<span class="text-[10px] font-serif uppercase tracking-widest">Theme</span>
+</button>
+<button class="flex items-center space-x-2 text-[#1A1C1C] dark:text-[#F9F9F9] opacity-40 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-sm" data-icon="bookmark">bookmark</span>
+<span class="text-[10px] font-serif uppercase tracking-widest">Save</span>
+</button>
+</div>
+</div>
+</footer>
+<!-- Decorative Corner Elements (Manuscript style) -->
+<div class="fixed top-24 right-12 hidden xl:block">
+<div class="w-[1px] h-32 bg-outline-variant/20 mb-4"></div>
+<p class="text-[10px] vertical-text uppercase tracking-widest opacity-20 transform rotate-90 origin-top-right whitespace-nowrap">Manuscript ID: 992-04-X</p>
+</div>
+</body></html>
